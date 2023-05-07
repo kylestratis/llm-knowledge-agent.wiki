@@ -32,12 +32,13 @@ This should consist of a main loop the coordinates several task agents (see [Bab
 **Note:** These are tentative, some are less necessary than others
 - Ingest input text
     - Because we will be reusing the input text, store it in memory and make the embedding in pinecone(?)
-- Task: Ingest existing knowledgebase
+- Ingest existing knowledgebase
     - Add all items to vector DB as embeddings for later search
     - Strip out metadata
 - Summarizer - summarizes text
 - Main point/argument finder - finds the main points or arguments of the article
 - Assertion finder - finds assertions of fact
+- Literature note generator - builds a literature note
 - Knowledge generator - generates zettels (how? Just use main points? Expand on them?)
 - Zettel connector - uses semantic similarity search to find related zettels and either add to them or use backlinking to connect them based on similarity
 
@@ -46,3 +47,4 @@ This should consist of a main loop the coordinates several task agents (see [Bab
 - Multimedia parsing
 - Support for larger media (books, etc.)
 - Outline + section summaries
+- Support for multiple note-taking tools
