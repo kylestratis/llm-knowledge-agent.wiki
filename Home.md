@@ -30,11 +30,10 @@ This should consist of a main loop the coordinates several task agents (see [Bab
 
 ## Task agents
 **Note:** These are tentative, some are less necessary than others
-- Ingest input text
-    - Because we will be reusing the input text, store it in memory and make the embedding in pinecone(?)
-- Ingest existing knowledgebase
+- Ingest input text ([issue](https://github.com/kylestratis/llm-knowledge-agent/issues/4))
+    - Because we will be reusing the input text, store it in memory.
+- Ingest existing knowledgebase ([issue](https://github.com/kylestratis/llm-knowledge-agent/issues/5))
     - Add all items to vector DB as embeddings for later search
-    - Strip out metadata
 - Summarizer - summarizes text
 - Main point/argument finder - finds the main points or arguments of the article
 - Assertion finder - finds assertions of fact
